@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/Dhi-Pay/static/css/main.193ff6e7.css",
+    "main.js": "/Dhi-Pay/static/js/main.f195bb86.js",
+    "static/js/453.b14292d2.chunk.js": "/Dhi-Pay/static/js/453.b14292d2.chunk.js",
+    "static/media/image-3.PNG": "/Dhi-Pay/static/media/image-3.422688a69b1557f101e9.PNG",
+    "static/media/image-2.PNG": "/Dhi-Pay/static/media/image-2.495aba82c4a55e78342b.PNG",
+    "static/media/image-1.PNG": "/Dhi-Pay/static/media/image-1.f768fd6c67c70c9469af.PNG",
+    "index.html": "/Dhi-Pay/index.html",
+    "main.193ff6e7.css.map": "/Dhi-Pay/static/css/main.193ff6e7.css.map",
+    "main.f195bb86.js.map": "/Dhi-Pay/static/js/main.f195bb86.js.map",
+    "453.b14292d2.chunk.js.map": "/Dhi-Pay/static/js/453.b14292d2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.193ff6e7.css",
+    "static/js/main.f195bb86.js"
+  ]
+}
