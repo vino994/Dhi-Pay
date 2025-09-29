@@ -1,0 +1,181 @@
+/* Global background */
+body {
+  background-color: #f5f7fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Travel section wrapper */
+.travel-section-wrapper {
+  background-color: #f5f7fa;
+  padding: 30px 20px;
+}
+
+/* Location dropdown styling */
+.location-input {
+  border: 1px solid #ced4da;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background-color: #fff;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Swap icon between locations */
+.swap-icon {
+  font-size: 20px;
+  cursor: pointer;
+  color: #007bff;
+  transition: transform 0.2s ease;
+}
+
+.swap-icon:hover {
+  transform: rotate(90deg);
+}
+
+/* Date input styling */
+.date-input,
+.form-control[type="date"] {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+}
+
+/* Special fares card */
+.special-card {
+  background-color: #fff;
+  border: none;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.special-card h6 {
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.special-card small {
+  color: #1ebd2e;
+  font-weight: bold;
+}
+
+/* Nav tabs styling */
+.nav-tabs .nav-link {
+  border: none !important;
+  background: transparent !important;
+  font-weight: 500;
+  color: #333;
+}
+
+.nav-tabs .nav-link.active {
+  border-bottom: 2px solid #007bff !important;
+  color: #007bff !important;
+}
+
+/* Card headers */
+.card h5 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .location-input {
+    font-size: 13px;
+  }
+
+  .swap-icon {
+    font-size: 18px;
+  }
+
+  .date-input {
+    font-size: 13px;
+  }
+
+  .nav-tabs .nav-link {
+    font-size: 13px;
+  }
+}
+/* Background wrapper */
+.travel-section-wrapper {
+  background-color: #f5f7fa;
+  padding: 30px 20px;
+}
+
+/* Input styling */
+.form-control {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+}
+
+/* Date input */
+.form-control[type="date"] {
+  background-color: #fff;
+}
+
+/* Tabs styling */
+.nav-tabs .nav-link {
+  border: none !important;
+  background: transparent !important;
+  font-weight: 500;
+  color: #333;
+}
+
+.nav-tabs .nav-link.active {
+  border-bottom: 2px solid #007bff !important;
+  color: #007bff !important;
+}
+
+/* Special fares section */
+.card h6 {
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.card small {
+  color: #555;
+  font-size: 12px;
+}
+
+.card .text-success {
+  color: #1ebd2e !important;
+  font-weight: bold;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .form-control {
+    font-size: 13px;
+  }
+
+  .nav-tabs .nav-link {
+    font-size: 13px;
+  }
+}
+/* Suggestion dropdown */
+.suggestion-box {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ced4da;
+  border-top: none;
+  z-index: 10;
+  max-height: 200px;
+  overflow-y: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  border-radius: 0 0 6px 6px;
+}
+
+.suggestion-item {
+  padding: 10px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.suggestion-item:hover {
+  background-color: #f1f1f1;
+}
